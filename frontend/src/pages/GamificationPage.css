@@ -1,0 +1,282 @@
+.gamification-page {
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.gamification-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.gamification-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.gamification-header p {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Streak Section */
+.streak-section {
+  margin-bottom: 3rem;
+}
+
+.streak-card {
+  background: linear-gradient(135deg, #f59e0b 0%, #ec4899 100%);
+  color: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 16px rgba(245, 158, 11, 0.3);
+}
+
+.streak-icon {
+  font-size: 3.5rem;
+  flex-shrink: 0;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.streak-content h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.streak-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0.5rem 0;
+}
+
+.streak-message {
+  margin: 0.5rem 0 0 0;
+  opacity: 0.95;
+}
+
+.milestone-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.milestone {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  border: 2px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.milestone.unlocked {
+  border-color: #10b981;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+  transform: scale(1.05);
+}
+
+.milestone:hover {
+  transform: translateY(-4px);
+}
+
+.milestone-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.milestone p {
+  margin: 0.25rem 0;
+  font-size: 0.875rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.milestone-status {
+  font-size: 1.25rem;
+  margin-top: 0.5rem !important;
+}
+
+/* Badge Showcase */
+.badge-showcase {
+  margin-bottom: 3rem;
+}
+
+.badge-showcase h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.badge-subtitle {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.badge-display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.5rem;
+}
+
+.badge-item {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  border: 2px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.badge-item.earned {
+  border-color: #f59e0b;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(245, 158, 11, 0.02) 100%);
+  transform: scale(1.05);
+}
+
+.badge-item:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.badge-icon-large {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-title {
+  font-weight: 700;
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.badge-rarity {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-earned {
+  font-size: 1.25rem;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Leaderboards */
+.leaderboards-section {
+  margin-bottom: 3rem;
+}
+
+.leaderboards-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+.leaderboards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* Stats Section */
+.stats-section {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stats-section h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1.5rem 0;
+  color: #1f2937;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0 0 0.25rem 0;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .streak-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .leaderboards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .gamification-header h1 {
+    font-size: 1.875rem;
+  }
+
+  .streak-icon {
+    font-size: 2.5rem;
+  }
+
+  .streak-number {
+    font-size: 2rem;
+  }
+
+  .milestone-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .badge-display {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

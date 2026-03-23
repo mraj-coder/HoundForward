@@ -1,0 +1,162 @@
+.carousel-container {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.carousel-slide {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+  border-radius: 0.5rem;
+  border-left: 4px solid;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  animation: slideInUp 0.5s ease;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-emoji {
+  font-size: 3rem;
+  flex-shrink: 0;
+  text-align: center;
+  min-width: 80px;
+}
+
+.slide-content {
+  flex: 1;
+}
+
+.slide-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: #1f2937;
+}
+
+.slide-instruction {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.carousel-btn {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.875rem;
+}
+
+.carousel-btn:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.carousel-btn:active {
+  transform: translateY(0);
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #d1d5db;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.indicator.active {
+  background-color: #10b981;
+  border-color: #10b981;
+  transform: scale(1.2);
+}
+
+.indicator:hover {
+  border-color: #10b981;
+}
+
+.carousel-progress {
+  width: 100%;
+  height: 3px;
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+@media (max-width: 640px) {
+  .carousel-container {
+    padding: 1rem;
+  }
+
+  .carousel-slide {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .slide-emoji {
+    font-size: 2.5rem;
+  }
+
+  .carousel-controls {
+    flex-wrap: wrap;
+  }
+
+  .carousel-btn {
+    flex: 1;
+    min-width: 100px;
+    font-size: 0.75rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .prev-btn,
+  .next-btn {
+    flex: 1;
+  }
+
+  .carousel-indicators {
+    order: 3;
+    width: 100%;
+  }
+}
